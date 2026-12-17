@@ -1,0 +1,20 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #f4f6f9; color: #333; }
+body.dark { background: #1a202c; color: #e2e8f0; }
+
+.navbar { display: flex; justify-content: space-between; padding: 1rem 2rem; background: #2b6cb0; color: #fff; }
+.navbar a { color: #fff; text-decoration: none; margin-left: 1rem; }
+.container { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+.hero { text-align: center; padding: 3rem 1rem; background: #fff; border-radius: 8px; }
+.btn { display: inline-block; padding: 0.6rem 1.2rem; background: #2b6cb0; color: #fff; border: none; border-radius: 5px; cursor: pointer; text-decoration: none; }
+.form label { display: block; margin-top: 1rem; font-weight: bold; }
+.form input, .form select, .form textarea { width: 100%; padding: 0.5rem; margin-top: 0.3rem; border: 1px solid #cbd5e0; border-radius: 5px; }
+.card { background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); margin-bottom: 1rem; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
+.table { width: 100%; border-collapse: collapse; background: #fff; }
+.table th, .table td { padding: 0.7rem; text-align: left; }
+.badge { padding: 0.2rem 0.6rem; border-radius: 4px; background: #38a169; color: #fff; }
+
+@media (max-width: 600px) {
+    .navbar { flex-direction: column; gap: 0.5rem; }
+}
